@@ -1,3 +1,8 @@
+<style>
+body {
+'Microsoft Yahei', 黑体, 'Helvetica Neue'
+}
+</style>
 _This is a site for an old man to struggle to catch up with the dream._
 
 ## Topics
