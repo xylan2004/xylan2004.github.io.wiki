@@ -1,6 +1,6 @@
 <style>
 body {
-'Microsoft Yahei', 黑体, 'Helvetica Neue'
+font-family: 'Microsoft Yahei', 黑体, 'Helvetica Neue'
 }
 </style>
 _This is a site for an old man to struggle to catch up with the dream._
@@ -10,4 +10,4 @@ _This is a site for an old man to struggle to catch up with the dream._
 * 电商平台：业务流程、平台、模块、数据流
 * NoSQL：发展思路，以及究竟适用于什么场景
 * 高并发情况下的库存竞争如何处理，以及由此引出的一些问题
-<p class="bg-blue" markdown="1">弗朗茨·李斯特（Franz Liszt，1811年10月22日－1886年7月31日），著名匈牙利作曲家、钢琴家、指挥家，是**浪漫主义前期**最杰出的代表人物之一。</p>
+<p style="font-family: 'Microsoft Yahei', 黑体, 'Helvetica Neue'" markdown="1">弗朗茨·李斯特（Franz Liszt，1811年10月22日－1886年7月31日），著名匈牙利作曲家、钢琴家、指挥家，是**浪漫主义前期**最杰出的代表人物之一。</p>
